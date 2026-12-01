@@ -61,6 +61,10 @@ typedef struct
 typedef struct
 {
     sync_acc_t acc;
+#ifdef CONFIG_REALTEK_USING_PPT_SYNC_MASTER_KC_KM
+    uint32_t extra_acc;
+    sync_acc_t acc2;
+#endif
 } sync_bond_info_t;
 
 #pragma pack()

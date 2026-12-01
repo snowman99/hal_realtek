@@ -4,3 +4,7 @@
 if(CONFIG_REALTEK_USING_PPT_SYNC_MASTER OR CONFIG_REALTEK_USING_PPT_SYNC_SLAVE)
     add_subdirectory(sync)
 endif()
+
+if(CONFIG_REALTEK_USING_PPT_SYNC_MASTER_KC_KM) 
+    add_subdirectory(keychron)
+endif()
