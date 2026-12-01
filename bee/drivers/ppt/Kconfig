@@ -7,8 +7,7 @@ config REALTEK_PPT
 
 config REALTEK_USING_PPT_SYNC_MASTER
 	bool "RealTek ppt master library"
-	default n
-	#y if REALTEK_PPT && !REALTEK_USING_PPT_SYNC_SLAVE
+	default y if REALTEK_PPT && !REALTEK_USING_PPT_SYNC_SLAVE
 	select USE_HAL_REALTEK_ENHTIM
 	help
 		This option enables the ppt master library for REALTEK MCU.
