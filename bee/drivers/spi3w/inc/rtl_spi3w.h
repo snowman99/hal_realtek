@@ -26,13 +26,13 @@ extern "C" {
  *============================================================================*/
 #include "utils/rtl_utils.h"
 #if defined (CONFIG_SOC_SERIES_RTL87X2G)
-#include "SPI3W/src/rtl87x2g/rtl_spi3w_def.h"
+#include "spi3w/src/rtl87x2g/rtl_spi3w_def.h"
 #elif defined (CONFIG_SOC_SERIES_RTL87X3E)
-#include "SPI3W/src/rtl87x3e/rtl_spi3w_def.h"
+#include "spi3w/src/rtl87x3e/rtl_spi3w_def.h"
 #elif defined (CONFIG_SOC_SERIES_RTL87X3D)
-#include "SPI3W/src/rtl87x3d/rtl_spi3w_def.h"
+#include "spi3w/src/rtl87x3d/rtl_spi3w_def.h"
 #elif defined (CONFIG_SOC_SERIES_RTL8762J)
-#include "SPI3W/src/rtl87x2j/rtl_spi3w_def.h"
+#include "spi3w/src/rtl87x2j/rtl_spi3w_def.h"
 #endif
 
 /** \defgroup SPI3W    SPI3W
